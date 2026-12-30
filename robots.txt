@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://biotech.rgnlabs.in/sitemap.xml
